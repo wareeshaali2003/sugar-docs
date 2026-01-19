@@ -6,6 +6,14 @@ Please [contact us](contact.md) or directly send pull requests to
 the [GitHub repository](https://github.com/sugarlabs/sugar-docs).
 
 This documentation lives in <https://github.com/sugarlabs/sugar-docs>
+### Sending a Pull Request
+
+1. Fork the repository
+2. Clone your fork
+3. Create a new branch
+4. Make your changes
+5. Commit and push
+6. Open a Pull Request
 
 Contributing images
 -------------------
